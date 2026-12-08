@@ -20,7 +20,7 @@ sqlmodel = "^0.0.48"
 pyhocon = "^0.3.63"
 numba = "^0.68.1"
 scipy = "^1.17.1" # required by numba
-geoalchemy2 = "^0.20.0"
+geoalchemy2 = "^0.21.0"
 psycopg2-binary = "^2.9.13"
 
 [tool.poetry.group.dev.dependencies]
@@ -28,8 +28,8 @@ pytest = "^9.2.0"
 jupyter = "~=1.1.0"
 black = { extras = ["jupyter"], version = "~26.10.1" }
 flake8 = "^7.5.0"
-flake8-black = "^0.4.0"
-flake8-isort = "^7.0.0"
+flake8-black = "^0.5.0"
+flake8-isort = "^7.1.0"
 pre-commit = "~=4.7.0"
 PyYAML = "^6.0"
 deptry = "^0.25.1" # find unused dependencies
