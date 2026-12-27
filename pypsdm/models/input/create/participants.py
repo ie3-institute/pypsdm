@@ -110,16 +110,16 @@ def create_storages_data(
     operator=None,
     controlling_em=None,
 ):
+    if not p_max:
+        p_max = e_storage / 2
     if not s_rated:
-        s_rated = e_storage / 2
+        s_rated = p_max / cos_phi_rated
     if not q_characteristics:
         q_characteristics = fixed_q_characteristics(cos_phi_rated)
     if not type_uuid:
         type_uuid = str(uuid4())
     if not type_id:
         type_id = f"Type_{id}"
-    if not p_max:
-        p_max = s_rated
     if not uuid:
         uuid = str(uuid4())
     return pd.Series(
